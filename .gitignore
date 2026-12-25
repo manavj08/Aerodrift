@@ -6,3 +6,24 @@ venv/
 .env
 *.db
 *.pdf
+
+# Security & Local Artifacts (Day 2 Hygiene)
+.env
+.env.*
+!.env.example
+!.env.local.example
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.pem
+*.key
+*.crt
+*.pfx
+*.log
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
